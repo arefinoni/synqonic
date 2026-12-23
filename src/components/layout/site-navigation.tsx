@@ -11,6 +11,7 @@ const navigation = [
   { label: "Resources", href: "/resources" },
   { label: "Media", href: "/media" },
   { label: "Community", href: "/community" },
+  { label: "Socials", href: "/socials" },
   { label: "About", href: "/about" },
 ];
 

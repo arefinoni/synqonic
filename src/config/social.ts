@@ -10,6 +10,7 @@ export type SocialPlatform =
   | "kick"
   | "medium"
   | "facebook"
+  | "telegram"
   | "discord";
 
 export type SocialLink = {
@@ -58,6 +59,7 @@ export const secondarySocialGroups: SocialGroup[] = [
     links: [
       { platform: "bluesky", label: "Bluesky", href: "https://bsky.app/profile/synqonic.bsky.social", category: "Social" },
       { platform: "mastodon", label: "Mastodon", href: "https://mastodon.social/@synqonic", category: "Social" },
+      { platform: "telegram", label: "Telegram", href: "https://t.me/synqonic", category: "Social" },
     ],
   },
 ];

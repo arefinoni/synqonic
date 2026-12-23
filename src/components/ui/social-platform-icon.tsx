@@ -38,6 +38,8 @@ export function SocialPlatformIcon({ platform, className = "" }: SocialPlatformI
       return <svg {...common}><path d="M3 6.1 8.1 4l5.1 11L18.3 4 21 5.2v13.6L18 20V9.1l-4.8 10.4h-1.3L7 9.1v9.1l2.1 1.1H3l2.1-1.1V7.3L3 6.1Z" fill="currentColor"/></svg>;
     case "facebook":
       return <svg {...common}><path d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H8v3h2.6v8H14Z" fill="currentColor"/></svg>;
+    case "telegram":
+      return <svg {...common}><path d="m21.5 4.2-3.2 15.1c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.7 12.9.8 11.4c-1.1-.3-1.1-1.1.2-1.6L20.1 2.5c.9-.3 1.7.2 1.4 1.7Z" fill="currentColor"/></svg>;
     case "discord":
       return <svg {...common}><path d="M19.6 5.2A18 18 0 0 0 15.2 4l-.6 1.2a16 16 0 0 0-5.2 0L8.8 4a18 18 0 0 0-4.4 1.2C1.6 9.3.8 13.4 1.2 17.5a18 18 0 0 0 5.4 2.7l1.2-2a11 11 0 0 1-1.9-.9l.5-.4a13 13 0 0 0 11.2 0l.5.4a11 11 0 0 1-1.9.9l1.2 2a18 18 0 0 0 5.4-2.7c.5-4.8-.8-8.9-3.2-12.3ZM8.8 14.7c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z" fill="currentColor"/></svg>;
   }
